@@ -32,7 +32,7 @@ Bu proje, **HTML, CSS ve JavaScript** kullanılarak geliştirilen **Gerçek Zama
 
 ### 🔎 Filtreleme & Sıralama (Opsiyonel)
 - Kullanıcılar **"Sadece tamamlananları göster"** kutucuğunu işaretleyerek tamamlanan görevleri filtreleyebilir.
-- **Öncelik sırasına göre sıralama** yapılabilir (Düşük → Yüksek).
+- **Öncelik sırasına göre sıralama** yapılabilir (Yüksek → Düşük).
 
 ## 🌍 Proje Linki
 [Real-Time Task Management](https://helinucar.github.io/Insider-CodeCraft-Bootcamp/week-two/final-project/)

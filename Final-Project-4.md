@@ -23,7 +23,7 @@ Bu proje, **API'den kullanıcı verisi alarak**, **localStorage ile önbelleğe 
 ### 📂 2. Kullanıcıları Listeleme
 - Kullanıcılar **dinamik olarak ekrana eklenir**.
 - Her kullanıcı **kart şeklinde** gösterilir.
-- Kullanıcı bilgileri: **Ad, e-posta adresi**.
+- Kullanıcı bilgileri: **Ad, e-posta adresi, adres**.
 
 ### ❌ 3. Kullanıcı Silme
 - Kullanıcılar, **"Sil"** butonu ile kaldırılabilir.
@@ -48,8 +48,9 @@ Bu proje, **API'den kullanıcı verisi alarak**, **localStorage ile önbelleğe 
 5. Tüm kullanıcılar silindiğinde "Yeniden Yükle" butonu görünür.
 
 ## 🔗 Proje Linki
-Projenin detaylarına aşağıdaki bağlantıdan ulaşabilirsiniz:  
-[📌 Proje Sayfası](https://helinucar.github.io/Insider-CodeCraft-Bootcamp/week-four/final-project/)
-[📌 Script Dosyası](https://github.com/HelinUcar/Insider-CodeCraft-Bootcamp/blob/main/week-four/final-project/script.js)
+Projenin detaylarına aşağıdaki bağlantılardan ulaşabilirsiniz:
+
+- [📌 Proje Sayfası](https://helinucar.github.io/Insider-CodeCraft-Bootcamp/week-four/final-project/)
+- [📌 Script Dosyası](https://github.com/HelinUcar/Insider-CodeCraft-Bootcamp/blob/main/week-four/final-project/script.js)
 
 
