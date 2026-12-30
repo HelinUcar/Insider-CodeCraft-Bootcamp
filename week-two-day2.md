@@ -15,7 +15,7 @@ Collatz dizisi, her sayının belirli bir kurala göre dönüşerek **1'e ulaşa
 13 → 40 → 20 → 10 → 5 → 16 → 8 → 4 → 2 → 1
 ```
 
-Bu zincir **10 adımda 1’e ulaşır**.
+Bu zincir **10 sayıdan oluşur** ve **9 adımda 1’e ulaşır**.
 
 ## 🔹 Kod Açıklaması
 

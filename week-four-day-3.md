@@ -55,7 +55,7 @@ addItem(productId, quantity = 1) {
 **Nasıl Kullanılır?**
 
 - Sayfayı açıp işlemi gerçekleştirirken **tarayıcı durur**.
-- Developer Tools → Console veya Scope sekmesinden değişkenleri görebilirim.
+- Developer Tools → Console sekmesinden ya da Sources sekmesindeki Scope bölümünden değişkenleri görebilirim.
 
 ## 4. **Breakpoint Kullanımı (Chrome DevTools)**
 
@@ -75,7 +75,7 @@ addItem(productId, quantity = 1) {
 ## 5. **UI Güncelleme Hatalarını Kontrol Etme**
 
 - **Elements sekmesi** ile `#cart`, `#total` gibi elementlerin içeriğinin değişip değişmediğini kontrol ettim.
-- **Console'da **``** çalıştırarak UI güncellenmiş mi baktım.**
+- **Console'da** `#cart` elementinin içeriğini yazdırarak UI güncellenmiş mi baktım.
 
 Örnek:
 
@@ -120,7 +120,7 @@ if (product.stock <= quantity) {
 ### **Düzeltilmiş Kod:**
 ```js
 if (product.stock < quantity) {
-    throw new Error('Yetersiz stok! Stokta sadece ${product.stock} adet var.');
+    throw new Error(`Yetersiz stok! Stokta sadece ${product.stock} adet var.`);
 }
 ```
 
@@ -250,7 +250,7 @@ if (!cartElement || !totalElement) {
 ---
 
 ## Sonuç
-Bu doküman, alışveriş sepeti projesinde yapılan debugging işlemlerini ve kod iyileştirmelerini içermektedir. Hata ayıklama sürecinde **console.log, debugger, try-catch blokları ve hata mesajları** kullanılarak sorunlar tespit edilmiştir. Uygulama, artık daha sağlam ve hatasız çalışmaktadır.
+Bu doküman, alışveriş sepeti projesinde yapılan debugging işlemlerini ve kod iyileştirmelerini içermektedir. Hata ayıklama sürecinde **console.log, debugger, try-catch blokları ve hata mesajları** kullanılarak sorunlar tespit edilmiştir. Yukarıda listelenen hatalar düzeltilmiştir.
 
 ---
 
